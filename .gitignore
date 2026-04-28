@@ -1,0 +1,26 @@
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.python-version
+.venv/
+venv/
+env/
+ENV/
+
+# Build and package artifacts
+*.zip
+package-index/
+package-search/
+dist/
+build/
+coverage/
+
+# Editor and tooling
+.vscode/
+.idea/
+*.log
